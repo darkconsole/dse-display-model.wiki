@@ -36,6 +36,8 @@
 
 * The MCM is empty.
 
+* Move mode is not as smooth like in Fallout 4. It's a silly thing working in a simple way. The slower your PC is the more laggy the move mode will be.
+
 # Features
 
 * Craft bondage furniture at the forge. Place them anywhere in the world.
