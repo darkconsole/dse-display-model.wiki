@@ -56,4 +56,8 @@
 
 * NPCs will have their arousals reduced the longer they are on a device, unless they are flagged exhibitionist then it goes up.
 
+# Controls
+
+Just like my past mods it was designed for gamepad first. Here are how the buttons map so you can translate them in your head to whatever the keyboard buttons are.
+
 ![](https://i.imgur.com/uJdzTOO.png)
