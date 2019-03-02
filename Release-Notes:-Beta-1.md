@@ -38,6 +38,10 @@
 
 * Move mode is not as smooth like in Fallout 4. It's a silly thing working in a stupid way. The slower your PC is the more laggy the move mode will be.
 
+* Not all the devices have proper white low poly ghosts for move mode yet.
+
+* Some devices still have floating bits when there is no NPC in them, like the wood pony has floating cuffs. Those will be updated eventually for moar immersion.
+
 # Features
 
 * Craft bondage furniture at the forge. Place them anywhere in the world.
