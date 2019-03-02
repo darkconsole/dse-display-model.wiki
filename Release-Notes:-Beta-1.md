@@ -24,6 +24,8 @@
 
 * This mod is not doing anything super crazy that will _nuke_ your save but this is a BETA release and it does do strange things. Make a backup of your save so you can go back to having fun if I somehow ruin your life.
 
+* How it works is you craft furniture at the forge. They will be in your MISC inventory. To place them in the world you attempt to EQUIP, NOT DROP them and that will close the menu and place it automatically. Once the object is in the world you can talk to it to get a menu of options you can use.
+
 * Run FNIS after installation.
 
 # Known Issues
@@ -35,13 +37,8 @@
 * The MCM is empty.
 
 # Features
-<details>
-<summary>CLICK TO VIEW DETAILS</summary>
-<p>
 
 * Craft bondage furniture at the forge. Place them anywhere in the world.
-
-![](https://i.imgur.com/DteUCVh.gif)
 
 * Move them anywhere. If you are going to move a device more than a few meters it is better that you pick it up and re-drop it in the other room, the game does weird things with occlusion plane. Oldrim Display Model had the same problem.
 
@@ -59,5 +56,4 @@
 
 * NPCs will have their arousals reduced the longer they are on a device, unless they are flagged exhibitionist then it goes up.
 
-</p>
-</details>
+![](https://i.imgur.com/uJdzTOO.png)
