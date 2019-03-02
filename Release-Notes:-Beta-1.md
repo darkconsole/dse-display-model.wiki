@@ -14,7 +14,7 @@
 
 # Download
 
-* [COMING SOON]
+* https://drive.google.com/open?id=18X262NkucxVnj8J8IzW075pEDx6Ca48j
 
 # Discuss
 
