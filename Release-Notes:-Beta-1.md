@@ -46,6 +46,8 @@
 
 * Craft bondage furniture at the forge. Place them anywhere in the world.
 
+![](https://i.imgur.com/YYKphkw.gif)
+
 * Move them anywhere. If you are going to move a device more than a few meters it is better that you pick it up and re-drop it in the other room, the game does weird things with occlusion plane. Oldrim Display Model had the same problem.
 
 * Devices which allow head tracking can have their head tracking toggled via dialog with the NPC.
