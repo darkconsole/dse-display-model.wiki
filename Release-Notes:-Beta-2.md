@@ -40,7 +40,7 @@
 
 * Some devices still have floating bits when there is no NPC in them, like the wood pony has floating cuffs. Those will be updated eventually for moar immersion.
 
-# Changes since Beta 2
+# Changes since Beta 1
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
 <p>
