@@ -1,0 +1,124 @@
+# Requirements
+
+* Skyrim: Special Edition
+* SKSE64 2.0.7+ http://skse.silverlock.org/
+* SkyUI SE 5.2+ https://www.nexusmods.com/skyrimspecialedition/mods/12604
+* FNIS SE 7.4.5+ https://www.nexusmods.com/skyrimspecialedition/mods/3038
+* RaceMenu SE 0.2.4+ https://www.nexusmods.com/skyrimspecialedition/mods/19080
+* SexLab Framework SE 1.63 Beta 2+ https://www.loverslab.com/topic/91861-sexlab-framework-se-163-beta-2-april-5-2018/
+* SexLab Aroused Redux SSE v29+ https://www.loverslab.com/files/file/5482-sexlab-aroused-redux-sse-version-29/
+* UI Extensions 1.2.0+ https://www.nexusmods.com/skyrimspecialedition/mods/17561
+
+# Download
+
+* [coming soon]
+
+# Discuss
+
+* https://discord.gg/DMY7JQS
+
+# Important
+
+* SexLab Aroused has been moved from Optional to Required - there is something really weird going on in SSE where the soft dependency thing isn't working. If you tried previous releases and couldn't get anything to work and didn't install Aroused, that is probably why. I hope it can be made Optional again in the future. You can turn off the Lover's Desire garbage in the Aroused MCM so that it won't actually bother your gameplay.
+
+* This mod is not doing anything super crazy that will _nuke_ your save but this is a BETA release and it does do strange things. Make a backup of your save so you can go back to having fun if I somehow ruin your life.
+
+* How it works is you craft furniture at the forge. They will be in your MISC inventory. To place them in the world you attempt to EQUIP, NOT DROP them and that will close the menu and place it automatically. Once the object is in the world you can talk to it to get a menu of options you can use.
+
+* Run FNIS after installation.
+
+# Known Issues
+
+* Did you run FNIS?
+
+* You cannot yet "Use" devices yet e.g. self bondage. That option on the menu does nothing currently.
+
+* The MCM is empty.
+
+* Move mode is not as smooth like in Fallout 4. It's a silly thing working in a stupid way. The slower your PC is the more laggy the move mode will be.
+
+* Some devices still have floating bits when there is no NPC in them, like the wood pony has floating cuffs. Those will be updated eventually for moar immersion.
+
+# Changes since Beta 2
+<details>
+<summary>CLICK TO VIEW DETAILS</summary>
+<p>
+
+* you need to have the Display Model book in your inventory for the crafting patterns to show up at the forge. you can get the book from most weapon/armour dealers in town, like the lady right at the gates of whiterun. The book may also appear as random junk loot. or you can just cheat with the console or AddItemMenu.
+
+* the screen will tint blue while you are in device move or npc select mode. however, i have noticed some enb's somehow manage to completely neutralize the tint so all you get is like this almost unnoticeable blur around the edges.
+
+* ask sexlab before mounting actors to devices aka "dont bondage children".
+
+* experimental outfit disable dialog option.
+
+* experimental "follow me" dialog option.
+
+* exclusive new devices: The Chill, A Lamp.
+
+* ported new devices: The Chair, Rocking Horse, The Mannequin Men
+
+
+
+</p>
+</details>
+
+
+# Changes since Beta 1
+<details>
+<summary>CLICK TO VIEW DETAILS</summary>
+<p>
+
+* fix unintended breakage when sexlab aroused was not installed
+
+* fix unnecessary check for cbbe morphs
+
+* all current devices now have lower poly ghosts for move mode
+
+* small optimise to furniture placement code
+
+* placeable base script no longer needs dm api bound to property in ck. makes things simpler when i get around to explaining how to add your own furniture to dm later.
+
+</p>
+</details>
+
+# Features
+<details>
+<summary>CLICK TO VIEW DETAILS</summary>
+<p>
+
+* Craft bondage furniture at the forge. Place them anywhere in the world.
+
+![](https://i.imgur.com/YYKphkw.gif)
+
+* Move them anywhere. If you are going to move a device more than a few meters it is better that you pick it up and re-drop it in the other room, the game does weird things with occlusion plane. Oldrim Display Model had the same problem.
+
+* Devices which allow head tracking can have their head tracking toggled via dialog with the NPC.
+
+![](https://i.imgur.com/JWr00fL.png)
+
+* Facelighting can be toggled via dialog with the NPC.
+
+![](https://i.imgur.com/05yujVf.png)
+
+* Funitures which support it (the cage only atm) can randomize their poses if you leave them in your house alone long enough.
+
+* NPCs will moan while on devices. Some devices moan more than others.
+
+* NPCs will have their arousals reduced the longer they are on a device, unless they are flagged exhibitionist then it goes up.
+
+</p>
+</details>
+
+# Controls
+<details>
+<summary>CLICK TO VIEW DETAILS</summary>
+<p>
+
+Just like my past mods it was designed for gamepad first. Here are how the buttons map so you can translate them in your head to whatever the keyboard buttons are.
+
+![](https://i.imgur.com/uJdzTOO.png)
+
+</p>
+</details>
+
