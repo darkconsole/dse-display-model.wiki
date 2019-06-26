@@ -40,9 +40,6 @@
 * Some devices still have floating bits when there is no NPC in them, like the wood pony has floating cuffs. Those will be updated eventually for moar immersion.
 
 # Changes since Beta 2
-<details>
-<summary>CLICK TO VIEW DETAILS</summary>
-<p>
 
 * you need to have the Display Model book in your inventory for the crafting patterns to show up at the forge. you can get the book from most weapon/armour dealers in town, like the lady right at the gates of whiterun. The book may also appear as random junk loot. or you can just cheat with the console or AddItemMenu.
 
@@ -57,12 +54,6 @@
 * exclusive new devices: The Chill, A Lamp.
 
 * ported new devices: The Chair, Rocking Horse, The Mannequin Men
-
-
-
-</p>
-</details>
-
 
 # Changes since Beta 1
 <details>
