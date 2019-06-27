@@ -11,7 +11,7 @@
 
 # Download
 
-* [coming soon]
+* https://drive.google.com/open?id=13shYJrkbrDfhpVCgTgnwrpueNmmiHsVs
 
 # Discuss
 
@@ -41,9 +41,9 @@
 
 # Changes since Beta 2
 
-* you need to have the Display Model book in your inventory for the crafting patterns to show up at the forge. you can get the book from most weapon/armour dealers in town, like the lady right at the gates of whiterun. The book may also appear as random junk loot. or you can just cheat with the console or AddItemMenu.
+* you need to have the Display Model book in your inventory for the crafting patterns to show up at the forge. you can get the book from most weapon/armour dealers in town, like the lady right at the gates of whiterun. The book may also appear as random junk loot. or you can just cheat with the console or AddItemMenu. If this is a save you been playing on, it may take a few in-game days before vendors update their inventory.
 
-* the screen will tint blue while you are in device move or npc select mode. however, i have noticed some enb's somehow manage to completely neutralize the tint so all you get is like this almost unnoticeable blur around the edges.
+* the screen will tint blue while you are in device move or npc select mode. how-ev-er i have noticed some enb's somehow manage to completely neutralize the tint so all you get is like this almost unnoticeable blur around the edges of the screen instead.
 
 * ask sexlab before mounting actors to devices aka "dont bondage children".
 
@@ -54,6 +54,14 @@
 * exclusive new devices: The Chill, A Lamp.
 
 * ported new devices: The Chair, Rocking Horse, The Mannequin Men
+
+* "reload device" will also reload the json data now.
+
+* a lot of debug messages that were being printed in the top left corner have been moved to the console.
+
+* cleaned excess nodes from a lot of nifs
+
+* sexlab aroused is temporarily not an optional thing. see the bullet point in the IMPORTANT section above.
 
 # Changes since Beta 1
 <details>
