@@ -120,6 +120,7 @@ the interactions are now back, so you can sit on the person in the chair again. 
 
 * new furniture: steel sword.
 </p>
+</details>
 
 # Changes since Beta 3
 <details>
