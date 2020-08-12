@@ -92,5 +92,13 @@ NOTE: Ideally you would make a copy of your 3D model with no (real) textures, fe
 * `VMAD / Scripts / Script / dse_dm_ItemPlaceableBase / Property / Device ID` change the value which currently says `DSE-Test01` to say `Cark-Spazinator01` - your DeviceID.
 * `FULL - Name` change the value which currently says `DM3 | Test Furniture` to say `The Spazinator` - the proper name of your device, as it should be listed at the Forge. All the official Display Model Furniture have the prefix `DM3 | ` so that they appear together - it is acceptable for you to also prefix them `DM3 | ` or use your own prefix if you want.
 
+# 7) Create your Constructable Object (COBJ) so it can be built at the forge.
+
+;; todo
+
+# 8) Create your JSON file tying it all together.
+
+;; todo
+
 
 
