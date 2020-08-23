@@ -115,7 +115,7 @@ the interactions are now back, so you can sit on the person in the chair again. 
 
 * new furniture: the spermatank.
 
-* new furniture: lemonade stand. try placing it in a busy part of town >_>
+* new furniture: lemonade stand. try placing it in a busy part of town >_> it makes both lemonade and money!
 
 # Changes since Beta 4
 <details>
