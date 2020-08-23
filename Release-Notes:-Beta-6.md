@@ -17,7 +17,7 @@
 
 # Download
 
-* [NOT YET]
+* https://drive.google.com/file/d/10NqhL_ag7aYRJhojhF9yECDhgV_aJu2e/view?usp=sharing
 
 # Discuss
 
@@ -73,7 +73,7 @@ the interactions are now back, so you can sit on the person in the chair again. 
 
 * there is now a FOMOD Installer. Mainly because:
 
-* SexLab Aroused is once again Optional. By default, it is actually disabled now because that is more safe. If you have Sexlab Aroused be sure to click it on the fomod installer. If you insist on manually installing like a tard, rename `dse_dm_ExternSexlabAroused_Disabled.pex` to `dse_dm_ExternSexlabAroused.pex` - the reason it was done like this is because SSE seems to be unable to handle Soft Dependencies at all anymore, at least not the way we did them in Oldrim.
+* SexLab Aroused is once again Optional. By default, it is actually disabled now because that is more safe. If you have Sexlab Aroused be sure to click it on the fomod installer.
 
 * devices can now define in their JSON if they are "exhausting" or "arousing" which determines how they affect Sexlab Arousal.
 
@@ -91,15 +91,31 @@ the interactions are now back, so you can sit on the person in the chair again. 
 
 * when you talk to someone on furniture, and say release, they will engage the dm follow mode instead of walking away.
 
-* tweaks to the pose select menu to try be more clear about what slots are occupied
+* if you reload device, mounted actors will engage follow mode instead of walking away.
 
-* updated furniture: rocking horse has rocking again
+* tweaks to the pose select menu to try be more clear about what slots are occupied.
 
-* new furniture: purple lamp
+* fix walk/run speed while dm follow mode.
 
-* new furniture: tanning rack
+* fixed (maybe) the flicker (some) users were having with the ice block.
 
-* new furniture: the spermatank
+* added optional bard patch to installer. (this patch needs to be made better but it works for now)
+
+* optimized textures.
+
+* interaction is back, the only one that has them is the chair right now ported from the oldrim chair.
+
+* updated furniture: rocking horse has rocking again.
+
+* lot of scripting features and optimizations for linking objects to the furniture to make furniture that can do things. like the lamps toggle, tank fills, and lemonade stand product generation.
+
+* new furniture: purple lamp.
+
+* new furniture: tanning rack.
+
+* new furniture: the spermatank.
+
+* new furniture: lemonade stand. try placing it in a busy part of town >_>
 
 # Changes since Beta 4
 <details>
