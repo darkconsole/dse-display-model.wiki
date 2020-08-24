@@ -21,6 +21,17 @@
 
 * Hotfix 1: https://drive.google.com/file/d/18OJm6WZhv0LGdd-i79tDiQMjqDZfpRew/view?usp=sharing - Fixes "player cannot move after selfbondage" overwrite files from main download.
 
+# Install
+
+* Install the Main Download with your mod manager and step through the FOMOD installer.
+* Install the hotfix1 with your mod manager overwriting the Main Download.
+
+**Manual Install**
+
+1) Take a moment to remember you are the actual worst.
+2) If you DO NOT have SexLab Aroused, copy `patches/dse_dm_ExternSexlabAroused.pex` to `scripts` to disable SLA.
+3) If you DO want the bard patch, copy `patches/BardSongScript.pex` to `scripts`
+
 # Discuss
 
 * https://discord.gg/DMY7JQS
