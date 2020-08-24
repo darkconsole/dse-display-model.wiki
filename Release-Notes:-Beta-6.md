@@ -17,7 +17,9 @@
 
 # Download
 
-* https://drive.google.com/file/d/10NqhL_ag7aYRJhojhF9yECDhgV_aJu2e/view?usp=sharing
+* Main Download: https://drive.google.com/file/d/10NqhL_ag7aYRJhojhF9yECDhgV_aJu2e/view?usp=sharing
+
+* Hotfix 1: https://drive.google.com/file/d/18OJm6WZhv0LGdd-i79tDiQMjqDZfpRew/view?usp=sharing - Fixes "player cannot move after selfbondage" overwrite files from main download.
 
 # Discuss
 
