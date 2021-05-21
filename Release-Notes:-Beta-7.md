@@ -60,7 +60,7 @@
 
 * Fix load screen text and device position in the optional esp.
 
-* Fix the Lady Pot mesh for Argonians (note, this is still not actually attainable without cheating in the game as its not fully ready)
+* Fix the Lady Pot mesh for Argonians (note, this is still not actually attainable without cheating in the game as its not fully ready, but people are doing it anyway, so there you go)
 
 # Changes since Beta 5
 <details>
