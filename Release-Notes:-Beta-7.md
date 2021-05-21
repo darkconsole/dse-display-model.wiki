@@ -1,4 +1,4 @@
-# IF YOU ARE USING A VERSION OLDER THAN BETA 5: you need to read the section "changes since beta 5" carefully.
+# IF YOU ARE USING A VERSION OLDER THAN BETA 5: you need to read the section "changes since beta 5" carefully to ensure a smooth update.
 
 # Requirements
 
