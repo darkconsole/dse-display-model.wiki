@@ -50,6 +50,18 @@
 
 * Some devices still have floating bits when there is no NPC in them, like the wood pony has floating cuffs. Those will be updated eventually for moar immersion.
 
+# Changes since Beta 6
+
+* Fix player being unable to move after self-bondage.
+
+* Cleans up some log errors about missing properties related to juices. You may still have them though in your papyrus log until a fresh save. But its not a problem so you don't need to.
+
+* Having the book in your inventory is no longer required to tell NPCs to go away when they are following you.
+
+* Fix load screen text and device position in the optional esp.
+
+* Fix the Lady Pot mesh for Argonians (note, this is still not actually attainable without cheating in the game as its not fully ready)
+
 # Changes since Beta 5
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
