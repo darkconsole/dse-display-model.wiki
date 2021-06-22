@@ -62,7 +62,9 @@
 
 * Fix the Lady Pot mesh for Argonians (note, this is still not actually attainable without cheating in the game as its not fully ready, but people are doing it anyway, so there you go)
 
-* Add MCM option to not tint the screen in Move Mode
+* Add MCM option to not tint the screen in Move Mode.
+
+* Add MCM option to not tint the screen in Assign NPC Mode.
 
 * Fix (hopefully) camera aim targeting when activating Move Mode on a piece of furniture over your head. It's a shittone of trigonometry and I went to public school in fucking Indiana like 20 years ago ok I'm sorry roflmao.
 
