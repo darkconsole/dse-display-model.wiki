@@ -20,7 +20,7 @@ Honestly this is more important than you probably think it is. Here is an Exampl
 
 * You are calling your device `The Spazinator`
 
-* It is then suggested you name the NIF file `models\snark-dmpack1\Spazinator01.nif`
+* It is then suggested you name the NIF file `meshes\snark-dmpack1\Spazinator01.nif`
 
 * With all your custom textures being in `textures\snark-dmpack1`
 
