@@ -10,6 +10,21 @@ Things not covered by this guide that you will need to already know about before
 
 
 
+# Overview
+
+0. Decide on your naming
+1. Get your animation into FNIS
+2. Create the Idle Animation (IDLE)
+3. Create the Package (PACK) that points to the IDLE
+4. Create the Activator (ACTI) that references your Device ID
+5. Create the Static (STAT) "Move Ghost"
+6. Create the Misc Item (MISC) "Inventory Item" that references your DeviceID
+7. Create your Constructable Object (COBJ) so it can be built at the forge
+8. Create your JSON file tying it all together
+9. Releasing Your Expansion Pack
+
+
+
 # 0) Decide on your naming.
 
 Honestly this is more important than you probably think it is. Here is an Example.
