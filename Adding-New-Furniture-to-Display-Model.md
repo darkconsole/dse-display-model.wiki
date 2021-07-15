@@ -19,8 +19,8 @@ Things not covered by this guide that you will need to already know about before
 4. Create the Activator (ACTI) that references your Device ID
 5. Create the Static (STAT) "Move Ghost"
 6. Create the Misc Item (MISC) "Inventory Item" that references your DeviceID
-7. Create your Constructable Object (COBJ) so it can be built at the forge
-8. Create your JSON file tying it all together
+7. Create the Constructable Object (COBJ) so it can be built at the forge
+8. Create the JSON file tying it all together
 9. Releasing Your Expansion Pack
 
 
@@ -127,7 +127,7 @@ This is the object that lives in your inventory after you pick up a device, remo
 
 
 
-# 7) Create your Constructable Object (COBJ) so it can be built at the forge.
+# 7) Create the Constructable Object (COBJ) so it can be built at the forge.
 
 This teaches the game how to let the player use the forge to construct the device. Until now I told you to use ones obviously named Test as a template, but I can't give you a test template because the game would show it.
 
@@ -141,7 +141,7 @@ This teaches the game how to let the player use the forge to construct the devic
 
 
 
-# 8) Create your JSON file tying it all together.
+# 8) Create the JSON file tying it all together.
 
 This file defines everything about a device that describes things like what poses exist for it, any additional meshes that should be spawned, etc.
 
