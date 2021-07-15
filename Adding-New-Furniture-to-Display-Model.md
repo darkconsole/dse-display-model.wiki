@@ -152,9 +152,9 @@ This file defines everything about a device that describes things like what pose
 
     * Set `Device.Actors[0].Package` to the FormID for `snark_dm_PkgIdleSpazinator01A1`, your PACK from step 3.
 
-    * If your device short or close to the ground, set the `Device.GrabOffset` to a low number like 0-16.
+    * If your device is short or close to the ground, set the `Device.GrabOffset` to a low number like 0-16.
 
-    * If your device is as tall as an humanoid, set the `Device.GrabOffset` to a higher number like 64.
+    * If your device is as tall as a humanoid, set the `Device.GrabOffset` to a higher number like 64.
 
 You should now have a working furniture for the game. Go to the forge, craft your Spazinator, place it in the world, put an NPC on it, make sure it all works.
 
