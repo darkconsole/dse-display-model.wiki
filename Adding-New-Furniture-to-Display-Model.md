@@ -100,7 +100,7 @@ NOTE: Ideally you would make a copy of your 3D model with no (real) textures, fe
 
 # 6) Create the Misc Item (MISC) "Inventory Item" that references your DeviceID
 
-This is the object that lives in your inventory after you pick up a device, removing it from the game world. This is the item that is also given to the player when crafting furniture at the forge.
+This is the object that lives in your inventory after you pick up a device, removing it from the game world. This is also what is also given to the player when crafting furniture at the forge.
 
 1) In `dse-display-model.esp` find the Static `dse_dm_ItemTest01`, right click, `Copy as new record...`, name it `snark_dm_ItemSpazinator01`, select `snark-dmpack1.esp` and accept.
 
