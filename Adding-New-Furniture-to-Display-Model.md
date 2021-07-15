@@ -102,7 +102,7 @@ NOTE: Ideally you would make a copy of your 3D model with no (real) textures, fe
 
 This is the object that lives in your inventory after you pick up a device, removing it from the game world. This is also what is also given to the player when crafting furniture at the forge.
 
-1) In `dse-display-model.esp` find the Static `dse_dm_ItemTest01`, right click, `Copy as new record...`, name it `snark_dm_ItemSpazinator01`, select `snark-dmpack1.esp` and accept.
+1) In `dse-display-model.esp` find the Misc. Item `dse_dm_ItemTest01`, right click, `Copy as new record...`, name it `snark_dm_ItemSpazinator01`, select `snark-dmpack1.esp` and accept.
 
 2) Find your `snark_dm_ItemSpazinator01` and make the following edits:
 
