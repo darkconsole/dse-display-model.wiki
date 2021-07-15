@@ -188,7 +188,7 @@ When you are all done, your mod should have the following files.
 * `meshes\snark-dmpack1\Snark-Spazinator01-Ghost.nif` (if you made one)
 * `textures\snark-dmpack1\<any dds files>`
 
-If you are extending DM using another mod like ZAP you should NOT copy the meshes and texture files. You should be using them where that mod installed them, and then tell users that other mod is a required dependency. That is how you avoid getting yelled at for stealing.
+If you are extending DM using another mod like ZAP you should NOT copy the meshes and texture files. You should be using them where that mod installed them, and then tell users that other mod is a required dependency. That is how you avoid getting yelled at for stealing. The exception here is if you had to edit someone else's file to make it work, and they allow for that to happen.
 
 Zip that up with the structure intact and share your shit.
 
