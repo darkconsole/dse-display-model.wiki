@@ -38,6 +38,10 @@ The JSON file is what allows DM to find devices without having to edit DM, and i
 				],
 				"Equips": [
 					{ "Form": FORMID(ARMO) }
+				],
+				"Races": [
+					FORMID(RACE),
+					...
 				]
 			},
 			...
