@@ -59,7 +59,7 @@ The line in your `FNIS_snark-dmpack1_List.txt` would look something like this.
 
     b -md,AVIbHeadTrackSpine,AVbHumanoidFootIKDisable snark-dm-spazinator01-A1 poses\Snark-Spazinator01-A1.hkx
 
-This will allow the character's head to track people as they walk by while keeping their spine locked in place as well as prevent their feet from trying to "find" the ground. It can be tested by doing `player.sae snark-dm-Spazinator01-a1`
+This will allow the character's head to track people as they walk by, while keeping their spine locked in place, and prevent their feet from trying to "find" the ground. It can be tested by doing `player.sae snark-dm-Spazinator01-a1`
 
 You will need to run both of the FNIS tools, FNIS for Modders followed by FNIS for users. FNIS for Modders will generate a file called `meshes\actors\character\behaviors\snark-dmpack1\FNIS_snark-dmpack1_Behavior.hkx` that you will need to package with the mod.
 
