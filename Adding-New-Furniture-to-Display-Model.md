@@ -71,7 +71,7 @@ This teaches the game that the Idle/Pose exists.
 
 1) In `dse-display-model.esp` find the Idle Animation called `dse_dm_IdleTPose`, right click, `Copy as new record...`, name it `snark_dm_IdleSpazinator01A1`, select `snark-dmpack1.esp` and accept. Your ESP should now have a new entry that is a duplicate of my template.
 
-2) Find your `snark_dm_IdleSpazinator01A1` and edit the `ENAM - Animation Event` which currently says `dse-dm-tpose` to say `snark-dm-spazinator01-a1` - the name of the animation event in your FNIS.
+2) Find your `snark_dm_IdleSpazinator01A1` and edit the `ENAM - Animation Event` which currently says `dse-dm-tpose` to say `snark-dm-spazinator01-a1` - the name of the animation event in your FNIS from step 1.
 
 
 
