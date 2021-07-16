@@ -74,6 +74,10 @@
 
 * Add reaction support to interactions. You'll see the character on the chair squirming a little when you sit on them.
 
+* How-To guide in the right sidebar here on the wiki has been "finished" to describe the entire process of adding a new simple furniture to Display Model as an expansion pack.
+
+* Started documenting the JSON file info, also found in the right sidebar here on the wiki.
+
 # Changes since Beta 5
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
