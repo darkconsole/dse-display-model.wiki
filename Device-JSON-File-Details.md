@@ -14,8 +14,15 @@ The JSON file is what allows DM to find devices without having to edit DM, and i
 		"Actors": [
 			{
 				"Name": STRING,
-				"Package": FORMID(PACK)
-			}
+				"Package": FORMID(PACK),
+				"HeadTracking": BOOL,
+				"Pos": [ FLOAT, FLOAT, FLOAT ],
+				"Objects": [
+					{ "Form": FORMID(STATIC|MISC|LIGHT|ETC), "Name": STRING },
+					...
+				]
+			},
+			...
 		]
 	}
 }
