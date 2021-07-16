@@ -18,7 +18,7 @@ The JSON file is what allows DM to find devices without having to edit DM, and i
 				"HeadTracking": BOOL,
 				"Pos": [ FLOAT, FLOAT, FLOAT ],
 				"Objects": [
-					{ "Form": FORMID(STATIC|MISC|LIGHT|ETC), "Name": STRING },
+					{ "Form": FORMID(STATIC|MISC|LIGHT|ETC), "Name": STRING, "Pos": [ FLOAT, FLOAT, FLOAT ] },
 					...
 				]
 			},
