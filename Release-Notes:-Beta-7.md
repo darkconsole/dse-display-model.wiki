@@ -70,6 +70,10 @@
 
 * Fix missing lemonade stand move ghost.
 
+* Fix interactions showing "time bound" status messages.
+
+* Add reaction support to interactions. You'll see the character on the chair squirming a little when you sit on them.
+
 # Changes since Beta 5
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
