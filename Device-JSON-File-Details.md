@@ -13,6 +13,14 @@ The JSON file is what allows DM to find devices without having to edit DM, and i
 		"ActorCount": INT,
 		"GrabOffset": INT|FLOAT,
 		"RandomSlotOnLoad": BOOL,
+		"Objects": [
+			{
+				"Form": FORMID(*),
+				"Name": STRING,
+				"Pos": [ FLOAT, FLOAT, FLOAT ]
+			},
+			...
+		],
 		"Actors": [
 			{
 				"Name": STRING,
@@ -22,9 +30,9 @@ The JSON file is what allows DM to find devices without having to edit DM, and i
 				"Pos": [ FLOAT, FLOAT, FLOAT ],
 				"Objects": [
 					{
-						"Form": FORMID(STATIC|MISC|LIGHT|ETC),
+						"Form": FORMID(*),
 						"Name": STRING,
-						"Pos": [ FLOAT, FLOAT, FLOAT ] }
+						"Pos": [ FLOAT, FLOAT, FLOAT ]
 					},
 					...
 				],
