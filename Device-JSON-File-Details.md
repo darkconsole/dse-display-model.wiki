@@ -46,7 +46,7 @@ The JSON file is what allows DM to find devices without having to edit DM, and i
 						"Reaction": FORMID(PACK)
 					},
 					...
-				]
+				],
 				"Races": [
 					FORMID(RACE),
 					...
