@@ -10,12 +10,15 @@ The JSON file is what allows DM to find devices without having to edit DM, and i
 		"Activator": FORMID(ACTI),
 		"Ghost": FORMID(STAT),
 		"Inventory": FORMID(MISC),
+		"ActorCount": INT,
 		"GrabOffset": INT|FLOAT,
+		"RandomSlotOnLoad": BOOL,
 		"Actors": [
 			{
 				"Name": STRING,
 				"Package": FORMID(PACK),
 				"HeadTracking": BOOL,
+				"Moan": BOOL,
 				"Pos": [ FLOAT, FLOAT, FLOAT ],
 				"Objects": [
 					{
