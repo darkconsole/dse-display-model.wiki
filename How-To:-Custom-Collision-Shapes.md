@@ -12,7 +12,7 @@
 	- collision-file `shape.nif`
 	- template `template-clutter.nif` (you have to choose the folder, then set the file in the dropdown)
 	- tick `mesh data`
-	- copy the `bhkMoppBvTreeShape` into the bhkCollisionObject->bhkRigidBody on your final model.
+	- copy the `bhkMoppBvTreeShape` into the `bhkCollisionObject->bhkRigidBody` on your final model.
 	- delete old collision shape that may have been unseated by copying in new shape.
 	- make sure the chunk material's material is whatever it should be, and that layer is clutter.
 
