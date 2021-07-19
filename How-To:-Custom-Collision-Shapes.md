@@ -1,3 +1,12 @@
+### Tools Needed
+
+* Nifskope
+* ChunkMerge (https://drive.google.com/file/d/1hJvBKVcfQh3M-EZHprpm1KMYG5_rRafj/view?usp=sharing)
+
+
+
+### Process
+
 * Copy a BHK collision tree from a working mesh into the final mesh you want to have collision into your final model.
 	- the `BSXFlags`
 	- the `bhkCollisionObject`
