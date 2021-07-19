@@ -20,8 +20,8 @@
 
 * ChunkMerge:
 	- nif-file: overwrite `nifs\output.nif`
-	- collision-file `shape.nif`
-	- template `template-clutter.nif` (you have to choose the folder, then set the file in the dropdown)
+	- collision-file `nifs\shape.nif`
+	- template `nifs\template-clutter.nif` (you have to choose the folder, then set the file in the dropdown)
 	- tick `mesh data`
 
 * Nifskope:
