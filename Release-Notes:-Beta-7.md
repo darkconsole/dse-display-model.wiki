@@ -82,7 +82,7 @@
 
 * added "stay here" command.
 
-* updated chapel of dibella to new format where wrist cuffs are separate. you may need to talk to yours and choose "reload device" if you currently have some of them deployed.
+* updated chapel of dibella to new format where wrist cuffs are separate so you wont see them floating there idle anymore. if you currently have some of these furniture deployed with someone, you may need to talk to them and choose "reload device" before seeing the cuffs again.
 
 # Changes since Beta 5
 <details>
