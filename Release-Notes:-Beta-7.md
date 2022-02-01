@@ -84,6 +84,8 @@
 
 * updated chapel of dibella to new format where wrist cuffs are separate so you wont see them floating there idle anymore. if you currently have some of these furniture deployed with someone, you may need to talk to them and choose "reload device" before seeing the cuffs again.
 
+* new furniture: the board
+
 # Changes since Beta 5
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
