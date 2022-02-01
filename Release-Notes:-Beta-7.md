@@ -78,6 +78,12 @@
 
 * Started documenting the JSON file info, also found in the right sidebar here on the wiki.
 
+* slaves following via DM's "Follow Me" command will stand farther away while you are combat. more accurately they likely will not run away from combat but rather they won't keep trying to climb up your asscrack while kiting.
+
+* added "stay here" command.
+
+* updated chapel of dibella to new format where wrist cuffs are separate. you may need to talk to yours and choose "reload device" if you currently have some of them deployed.
+
 # Changes since Beta 5
 <details>
 <summary>CLICK TO VIEW DETAILS</summary>
