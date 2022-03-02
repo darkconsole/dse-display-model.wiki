@@ -22,7 +22,6 @@
 # Install
 
 * Install the Main Download with your mod manager and step through the FOMOD installer.
-* Install the hotfix1 with your mod manager overwriting the Main Download.
 
 **Manual Install**
 
@@ -78,13 +77,13 @@
 
 * Started documenting the JSON file info, also found in the right sidebar here on the wiki.
 
-* slaves following via DM's "Follow Me" command will stand farther away while you are combat. more accurately they likely will not run away from combat but rather they won't keep trying to climb up your asscrack while kiting.
+* Slaves following via DM's "Follow Me" command will stand farther away while you are combat. more accurately they likely will not run away from combat but rather they won't keep trying to climb up your asscrack while kiting.
 
-* added "stay here" command.
+* Added "stay here" command.
 
-* updated chapel of dibella to new format where wrist cuffs are separate so you wont see them floating there idle anymore. if you currently have some of these furniture deployed with someone, you may need to talk to them and choose "reload device" before seeing the cuffs again.
+* Updated chapel of dibella to new format where wrist cuffs are separate so you wont see them floating there idle anymore. If you currently have some of these furniture deployed with someone, you may need to talk to them and choose "reload device" before seeing the cuffs again.
 
-* new furniture: the board
+* New furniture: The Board
 
 # Changes since Beta 5
 <details>
