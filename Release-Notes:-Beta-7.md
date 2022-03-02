@@ -17,7 +17,7 @@
 
 # Download
 
-* Main Download: [NOT YET]
+* Main Download: https://github.com/darkconsole/dse-display-model/releases/download/v3.0.0-beta7/dse-display-model-vbeta7.zip
 
 # Install
 
