@@ -19,7 +19,7 @@ IF YOU ARE USING A VERSION OLDER THAN BETA 5: you need to read the section "chan
 
 # Download
 
-* Main Download: [link]
+* Main Download: https://github.com/darkconsole/dse-display-model/releases/download/v3.0.0-gamma1/dse-display-model-vgamma1.zip
 
 # Install
 
